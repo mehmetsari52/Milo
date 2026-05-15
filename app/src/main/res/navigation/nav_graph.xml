@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/anaMenuFragment">
+
+    <action
+        android:id="@+id/action_global_ariciTakvimFragment"
+        app:destination="@id/ariciTakvimFragment"
+        app:launchSingleTop="true" />
+
+
+    <fragment
+        android:id="@+id/tumKovanlarListeFragment"
+        android:name="com.mehmet.milo.view.TumKovanlarListeFragment"
+        android:label="fragment_tum_kovanlar_liste"
+        tools:layout="@layout/fragment_tum_kovanlar_liste" >
+
+
+
+        <action
+            android:id="@+id/action_tumKovanlarListeFragment_to_yeniKovanEkleFragment"
+            app:destination="@id/yeniKovanEkleFragment" />
+<!--        <action-->
+<!--            android:id="@+id/action_tumKovanlarListeFragment_to_bakimEkleFragment2"-->
+<!--            app:destination="@id/bakimEkleFragment" />-->
+        <action
+            android:id="@+id/action_tumKovanlarListeFragment_to_secilenKovanDetayliBilgilerFragment"
+            app:destination="@id/secilenKovanDetayliBilgilerFragment" />
+        <action
+            android:id="@+id/action_tumKovanlarListeFragment_to_kovanSilFragment"
+            app:destination="@id/kovanSilFragment" />
+        <action
+            android:id="@+id/action_tumKovanlarListeFragment_to_kovanGuncelleFragment"
+            app:destination="@id/kovanGuncelleFragment" />
+        <action
+            android:id="@+id/action_tumKovanlarListeFragment_to_anaMenuFragment"
+            app:destination="@id/anaMenuFragment" />
+        <action
+            android:id="@+id/action_tumKovanlarListeFragment_to_citaKonumuFragment"
+            app:destination="@id/citaKonumuFragment" />
+
+    </fragment>
+    <activity
+        android:id="@+id/mainActivity"
+        android:name="com.mehmet.milo.view.MainActivity"
+        android:label="activity_main"
+        tools:layout="@layout/activity_main" />
+    <fragment
+        android:id="@+id/yeniKovanEkleFragment"
+        android:name="com.mehmet.milo.view.YeniKovanEkleFragment"
+        android:label="fragment_yeni_kovan_eke"
+        tools:layout="@layout/fragment_yeni_kovan_ekle" >
+        <action
+            android:id="@+id/action_yeniKovanEkleFragment_to_tumKovanlarListeFragment"
+            app:destination="@id/tumKovanlarListeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/secilenKovanDetayliBilgilerFragment"
+        android:name="com.mehmet.milo.fragments.SecilenKovanDetayliBilgilerFragment"
+        android:label="fragment_secilen_kovan_detayli_bilgiler"
+        tools:layout="@layout/fragment_secilen_kovan_detayli_bilgiler" >
+        <argument
+            android:name="kovanId"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_secilenKovanDetayliBilgilerFragment_to_tumKovanlarListeFragment"
+            app:destination="@id/tumKovanlarListeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/kovanSilFragment"
+        android:name="com.mehmet.milo.view.KovanSilFragment"
+        android:label="fragment_kovan_sil"
+        tools:layout="@layout/fragment_kovan_sil" >
+        <action
+            android:id="@+id/action_kovanSilFragment_to_tumKovanlarListeFragment"
+            app:destination="@id/tumKovanlarListeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/kovanGuncelleFragment"
+        android:name="com.mehmet.milo.view.KovanGuncelleFragment"
+        android:label="fragment_kovan_guncelle"
+        tools:layout="@layout/fragment_kovan_guncelle" >
+        <action
+            android:id="@+id/action_kovanGuncelleFragment_to_kovanGuncelleKaydetFragment2"
+            app:destination="@id/kovanGuncelleKaydetFragment2" />
+    </fragment>
+    <fragment
+        android:id="@+id/kovanGuncelleKaydetFragment2"
+        android:name="com.mehmet.milo.view.KovanGuncelleKaydetFragment"
+        android:label="fragment_kovan_guncelle_kaydet"
+        tools:layout="@layout/fragment_kovan_guncelle_kaydet" >
+        <action
+            android:id="@+id/action_kovanGuncelleKaydetFragment2_to_tumKovanlarListeFragment"
+            app:destination="@id/tumKovanlarListeFragment" />
+        <argument
+            android:name="kovanId"
+            app:argType="integer" />
+    </fragment>
+    <fragment
+        android:id="@+id/gelirlerFragment"
+        android:name="com.mehmet.milo.view.GelirlerFragment"
+        android:label="GelirlerFragment" >
+        <action
+            android:id="@+id/action_gelirlerFragment_to_gelirEkleFragment"
+            app:destination="@id/gelirEkleFragment" />
+        <action
+            android:id="@+id/action_gelirlerFragment_to_gelirHesaplaFragment"
+            app:destination="@id/gelirHesaplaFragment" />
+        <action
+            android:id="@+id/action_gelirlerFragment_to_gelirDuzenleFragment"
+            app:destination="@id/gelirDuzenleFragment" />
+        <action
+            android:id="@+id/action_gelirlerFragment_to_gelirGiderFragment"
+            app:destination="@id/gelirGiderFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/gelirEkleFragment"
+        android:name="com.mehmet.milo.view.GelirEkleFragment"
+        android:label="GelirEkleFragment" >
+        <action
+            android:id="@+id/action_gelirEkleFragment_to_gelirlerFragment"
+            app:destination="@id/gelirlerFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/gelirHesaplaFragment"
+        android:name="com.mehmet.milo.view.GelirHesaplaFragment"
+        android:label="GelirHesaplaFragment" />
+    <fragment
+        android:id="@+id/gelirDuzenleFragment"
+        android:name="com.mehmet.milo.view.GelirDuzenleFragment"
+        tools:layout="@layout/fragment_gelir_duzenle">
+        <argument
+            android:name="gelirId"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_gelirDuzenleFragment_to_gelirlerFragment"
+            app:destination="@id/gelirlerFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/anaMenuFragment"
+        android:name="com.mehmet.milo.view.AnaMenuFragment"
+        android:label="AnaMenuFragment">
+
+        <!-- GirişFragment'ten buraya gelecek parametreler -->
+
+
+
+
+        <action
+            android:id="@+id/action_anaMenuFragment_to_tumKovanlarListeFragment"
+            app:destination="@id/tumKovanlarListeFragment" />
+
+        <action
+            android:id="@+id/action_anaMenuFragment_to_gelirlerFragment"
+            app:destination="@id/gelirlerFragment" />
+        <action
+            android:id="@+id/action_anaMenuFragment_to_notlarFragment"
+            app:destination="@id/notlarFragment" />
+        <action
+            android:id="@+id/action_anaMenuFragment_to_ariciTakvimFragment"
+            app:destination="@id/ariciTakvimFragment" />
+        <action
+            android:id="@+id/action_anaMenuFragment_to_notEkleFragment"
+            app:launchSingleTop="true"
+            app:destination="@id/notEkleFragment" />
+        <action
+            android:id="@+id/action_anaMenuFragment_to_fotografCekFragment"
+            app:destination="@id/fotografCekFragment" />
+        <action
+            android:id="@+id/action_anaMenuFragment_to_gelirGiderFragment"
+            app:destination="@id/gelirGiderFragment" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/notlarFragment"
+        android:name="com.mehmet.milo.view.NotlarFragment"
+        android:label="NotlarFragment" >
+        <action
+            android:id="@+id/action_notlarFragment_to_notDuzenleFragment"
+            app:destination="@id/notDuzenleFragment" />
+        <action
+            android:id="@+id/action_notlarFragment_to_notEkleFragment"
+            app:destination="@id/notEkleFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/notEkleFragment"
+        android:name="com.mehmet.milo.view.NotEkleFragment"
+        android:label="NotEkleFragment" >
+        <action
+            android:id="@+id/action_notEkleFragment_to_anaMenuFragment"
+            app:destination="@id/anaMenuFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/notDuzenleFragment"
+        android:name="com.mehmet.milo.view.NotDuzenleFragment"
+        android:label="Not Düzenle" >
+        <argument
+            android:name="noteId"
+            app:argType="integer" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/ariciTakvimFragment"
+        android:name="com.mehmet.milo.view.AriciTakvimFragment"
+        android:label="AriciTakvimFragment" >
+        <action
+            android:id="@+id/action_ariciTakvimFragment_to_bakimMaddeEkleFragment"
+            app:destination="@id/bakimMaddeEkleFragment" />
+        <action
+            android:id="@+id/action_ariciTakvimFragment_to_bakimMaddeDuzenleFragment"
+            app:destination="@id/bakimMaddeDuzenleFragment" />
+        <action
+            android:id="@+id/action_ariciTakvimFragment_to_anaMenuFragment"
+            app:destination="@id/anaMenuFragment" />
+
+
+    </fragment>
+    <fragment
+        android:id="@+id/bakimMaddeEkleFragment"
+        android:name="com.mehmet.milo.view.BakimMaddeEkleFragment"
+        android:label="BakimMaddeEkleFragment" >
+        <action
+            android:id="@+id/action_bakimMaddeEkleFragment_to_ariciTakvimFragment"
+            app:destination="@id/ariciTakvimFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/bakimMaddeDuzenleFragment"
+        android:name="com.mehmet.milo.view.BakimMaddeDuzenleFragment"
+        android:label="BakimMaddeDuzenleFragment" >
+        <action
+            android:id="@+id/action_bakimMaddeDuzenleFragment_to_ariciTakvimFragment"
+            app:destination="@id/ariciTakvimFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/fotografCekFragment"
+        android:name="com.mehmet.milo.view.FotografCekFragment"
+        android:label="fragment_fotograf_cek"
+        tools:layout="@layout/fragment_fotograf_cek" >
+        <action
+            android:id="@+id/action_fotografCekFragment_to_anaMenuFragment"
+            app:destination="@id/anaMenuFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/gelirGiderFragment"
+        android:name="com.mehmet.milo.view.GelirGiderFragment"
+        android:label="GelirGiderFragment" >
+        <action
+            android:id="@+id/action_gelirGiderFragment_to_anaMenuFragment"
+            app:destination="@id/anaMenuFragment" />
+        <action
+            android:id="@+id/action_gelirGiderFragment_to_gelirlerFragment"
+            app:destination="@id/gelirlerFragment" />
+        <action
+            android:id="@+id/action_gelirGiderFragment_to_euroKuruFragment"
+            app:destination="@id/euroKuruFragment" />
+        <action
+            android:id="@+id/action_gelirGiderFragment_to_giderlerFragment"
+            app:destination="@id/giderlerFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/euroKuruFragment"
+        android:name="com.mehmet.milo.view.EuroKuruFragment"
+        android:label="EuroKuruFragment" >
+        <action
+            android:id="@+id/action_euroKuruFragment_to_gelirGiderFragment"
+            app:destination="@id/gelirGiderFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/giderlerFragment"
+        android:name="com.mehmet.milo.view.GiderlerFragment"
+        android:label="fragment_giderler"
+        tools:layout="@layout/fragment_giderler" >
+        <action
+            android:id="@+id/action_giderlerFragment_to_gelirGiderFragment"
+            app:destination="@id/gelirGiderFragment" />
+        <action
+            android:id="@+id/action_giderlerFragment_to_giderEkleFragment"
+            app:destination="@id/giderEkleFragment" />
+        <action
+            android:id="@+id/action_giderlerFragment_to_giderDuzenleFragment"
+            app:destination="@id/giderDuzenleFragment" />
+        <action
+            android:id="@+id/action_giderlerFragment_to_giderHesaplaFragment"
+            app:destination="@id/giderHesaplaFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/giderEkleFragment"
+        android:name="com.mehmet.milo.view.GiderEkleFragment"
+        android:label="GiderEkleFragment" >
+        <action
+            android:id="@+id/action_giderEkleFragment_to_giderlerFragment"
+            app:destination="@id/giderlerFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/giderDuzenleFragment"
+        android:name="com.mehmet.milo.view.GiderDuzenleFragment"
+        android:label="GiderDuzenleFragment" >
+
+
+            <argument
+                android:name="giderId"
+                app:argType="string" />
+
+
+
+        <action
+            android:id="@+id/action_giderDuzenleFragment_to_giderlerFragment"
+            app:destination="@id/giderlerFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/giderHesaplaFragment"
+        android:name="com.mehmet.milo.view.GiderHesaplaFragment"
+        android:label="GiderHesaplaFragment" >
+        <action
+            android:id="@+id/action_giderHesaplaFragment_to_giderlerFragment"
+            app:destination="@id/giderlerFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/citaKonumuFragment"
+        android:name="com.mehmet.milo.view.CitaKonumuFragment"
+        android:label="CitaKonumuFragment" >
+        <action
+            android:id="@+id/action_citaKonumuFragment_to_tumKovanlarListeFragment"
+            app:destination="@id/tumKovanlarListeFragment" />
+    </fragment>
+
+
+</navigation>

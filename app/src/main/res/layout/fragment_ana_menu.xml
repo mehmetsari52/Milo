@@ -1,0 +1,45 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+
+
+
+    <!-- Notlar -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:layout_marginTop="26dp">
+
+        <Button
+            android:id="@+id/btnNotlar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Notlar"
+            android:textSize="26sp"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#FF826C" />
+    </FrameLayout>
+
+
+
+    <!-- Sesli Komut ve Sürekli Dinleme -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="32dp">
+
+        <Switch
+            android:id="@+id/switchContinuous"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sürekli Dinleme"
+            android:layout_marginStart="16dp"/>
+    </LinearLayout>
+
+</LinearLayout>

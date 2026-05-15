@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="120dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="4dp">
+
+    <com.ortiz.touchview.TouchImageView
+        android:id="@+id/imageViewSingle"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:scaleType="centerCrop"
+        android:background="@android:color/darker_gray" />
+
+    <TextView
+        android:id="@+id/textViewKaynakId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="12sp"
+        android:textColor="@android:color/holo_red_dark"
+        android:ellipsize="none"
+        android:singleLine="false"
+        android:lineSpacingExtra="2dp"
+        android:paddingTop="1dp"/>
+
+    <TextView
+        android:id="@+id/textViewNot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="12sp"
+        android:textColor="@android:color/holo_blue_dark"
+        android:ellipsize="none"
+        android:singleLine="false"
+        android:lineSpacingExtra="2dp"
+        android:paddingTop="2dp"/>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/GelirEkleMenu" android:title="Gelir Ekle" />
+    <item android:id="@+id/GelirHesaplaMenu" android:title="Gelir Hesapla" />
+
+
+</menu>

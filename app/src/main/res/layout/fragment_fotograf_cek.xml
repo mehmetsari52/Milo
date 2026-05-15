@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Komut ve durum göstermek için TextView -->
+    <TextView
+        android:id="@+id/tvCommand"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Komut burada gösterilecek"
+        android:textSize="16sp"
+        android:textColor="@android:color/black"
+        android:padding="8dp"
+        android:background="@android:color/darker_gray"/>
+
+    <!-- Seçilen Kovan/Çıta göstermek için TextView -->
+    <TextView
+        android:id="@+id/tvSelectedTarget"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Seçilen: -"
+        android:textSize="16sp"
+        android:textColor="@android:color/black"
+        android:padding="8dp"
+        android:background="@android:color/holo_blue_light"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Kamera önizleme için PreviewView -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_marginTop="16dp"
+        android:background="@android:color/darker_gray"/>
+
+    <!-- Fotoğraf önizleme için ImageView -->
+    <ImageView
+        android:id="@+id/ivPhoto"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_marginTop="16dp"
+        android:scaleType="fitCenter"
+        android:background="@android:color/darker_gray"/>
+
+    <!-- Butonlar -->
+    <Button
+        android:id="@+id/btnCapture"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fotoğraf Çek"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tüm Fotoğrafları Kaydet"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

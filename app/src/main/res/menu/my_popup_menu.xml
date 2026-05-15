@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/YeniKovanMenu" android:title="Yeni Kovan Ekle" />
+    <item android:id="@+id/CitaDuzenleMenu" android:title="Çıta Düzenle" />
+    <item android:id="@+id/logoutMenu" android:title="Çıkış Yap" />
+</menu>
